@@ -1,0 +1,87 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-01-24 16:45:06.234350",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "sent_date",
+  "template",
+  "sent_by",
+  "whatsapp_message_id",
+  "message_delivered",
+  "message_read",
+  "message_replied",
+  "column_break_ftf33",
+  "message"
+ ],
+ "fields": [
+  {
+   "fieldname": "template",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Template",
+   "options": "WhatsApp Templates"
+  },
+  {
+   "fieldname": "message",
+   "fieldtype": "Text",
+   "in_list_view": 1,
+   "label": "Message"
+  },
+  {
+   "fieldname": "sent_by",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Sent By",
+   "options": "User"
+  },
+  {
+   "fieldname": "sent_date",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Sent Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "message_delivered",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Message Delivered"
+  },
+  {
+   "fieldname": "column_break_ftf33",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "message_read",
+   "fieldtype": "Check",
+   "label": "Message Read"
+  },
+  {
+   "default": "0",
+   "fieldname": "message_replied",
+   "fieldtype": "Check",
+   "label": "Message Replied"
+  },
+  {
+   "fieldname": "whatsapp_message_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Whatsapp  Message Id"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-03-06 17:38:19.851925",
+ "modified_by": "Administrator",
+ "module": "WhatsApp Integration",
+ "name": "WhatsApp Message Log Table",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

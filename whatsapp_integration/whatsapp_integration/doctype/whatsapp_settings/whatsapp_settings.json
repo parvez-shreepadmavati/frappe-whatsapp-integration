@@ -1,0 +1,129 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-01-17 11:52:16.660945",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "access_token",
+  "column_break_mxkwj",
+  "api_endpoint",
+  "version",
+  "name_type",
+  "senders_whatsapp_no",
+  "section_break_djfj",
+  "column_break_fnhp",
+  "multi_select_options",
+  "scheduler_settings_section",
+  "validate_template",
+  "daily_message_limit_per_user"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "depends_on": "eval:doc.enabled==1",
+   "fieldname": "access_token",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Access Token",
+   "mandatory_depends_on": "eval:doc.enabled==1"
+  },
+  {
+   "depends_on": "eval:doc.enabled==1",
+   "fieldname": "version",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Version",
+   "mandatory_depends_on": "eval:doc.enabled==1"
+  },
+  {
+   "depends_on": "eval:doc.enabled==1",
+   "fieldname": "name_type",
+   "fieldtype": "Data",
+   "label": "Name Type",
+   "mandatory_depends_on": "eval:doc.enabled==1"
+  },
+  {
+   "fieldname": "scheduler_settings_section",
+   "fieldtype": "Section Break",
+   "label": "Scheduler Settings"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.enabled==1",
+   "fieldname": "validate_template",
+   "fieldtype": "Check",
+   "label": "validate template"
+  },
+  {
+   "depends_on": "eval:doc.enabled==1",
+   "fieldname": "daily_message_limit_per_user",
+   "fieldtype": "Data",
+   "label": "Daily Message Limit Per User"
+  },
+  {
+   "depends_on": "eval:doc.enabled==1",
+   "fieldname": "senders_whatsapp_no",
+   "fieldtype": "Data",
+   "label": "Sender's WhatsApp No"
+  },
+  {
+   "fieldname": "column_break_mxkwj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.enabled==1",
+   "fieldname": "api_endpoint",
+   "fieldtype": "Data",
+   "label": "API Endpoint",
+   "mandatory_depends_on": "eval:doc.enabled==1"
+  },
+  {
+   "depends_on": "eval:doc.enabled==1",
+   "fieldname": "section_break_djfj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "multi_select_options",
+   "fieldtype": "Table MultiSelect",
+   "label": "Multi Select Options",
+   "mandatory_depends_on": "eval:doc.enabled==1",
+   "options": "WhatsApp Settings MultiSelection"
+  },
+  {
+   "fieldname": "column_break_fnhp",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-03-12 11:05:46.789598",
+ "modified_by": "Administrator",
+ "module": "WhatsApp Integration",
+ "name": "WhatsApp Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

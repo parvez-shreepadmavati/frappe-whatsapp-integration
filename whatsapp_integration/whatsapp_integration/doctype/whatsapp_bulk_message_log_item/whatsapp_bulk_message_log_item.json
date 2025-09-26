@@ -1,0 +1,109 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-02-16 18:40:32.941058",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "lead_name",
+  "lead_contact",
+  "sent_date",
+  "template",
+  "sent_by",
+  "whatsapp_message_id",
+  "column_break_9m7y8",
+  "message",
+  "docname",
+  "message_replied",
+  "message_read",
+  "message_delivered"
+ ],
+ "fields": [
+  {
+   "fieldname": "sent_date",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Sent DateTime"
+  },
+  {
+   "fieldname": "template",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Template",
+   "options": "WhatsApp Templates"
+  },
+  {
+   "fieldname": "sent_by",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Sent By",
+   "options": "User"
+  },
+  {
+   "fieldname": "whatsapp_message_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Whatsapp Message Id"
+  },
+  {
+   "default": "0",
+   "fieldname": "message_delivered",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Message Delivered"
+  },
+  {
+   "default": "0",
+   "fieldname": "message_read",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": " Message Read"
+  },
+  {
+   "default": "0",
+   "fieldname": "message_replied",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Message Replied"
+  },
+  {
+   "fieldname": "column_break_9m7y8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "message",
+   "fieldtype": "Small Text",
+   "label": "Message"
+  },
+  {
+   "fieldname": "lead_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lead Name"
+  },
+  {
+   "fieldname": "lead_contact",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lead Contact"
+  },
+  {
+   "fieldname": "docname",
+   "fieldtype": "Data",
+   "label": "Docname"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-02-27 19:03:48.267755",
+ "modified_by": "Administrator",
+ "module": "WhatsApp Integration",
+ "name": "WhatsApp Bulk Message Log Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
